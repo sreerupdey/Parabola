@@ -1,0 +1,67 @@
+q<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sreerup Dey - Standard Forms of Parabola</title>
+</head>
+<body>
+
+    <h1 align="center">Standard Forms of Parabola</h1>
+
+    <p align="center">
+        This page explains the four standard equations of a parabola,
+        including their axis, focus, and directrix as shown in the diagram.
+    </p>
+
+    <hr>
+
+    <h2>1. Parabola Opening to the Right</h2>
+    <p><b>Equation:</b> y² = 4ax</p>
+    <ul>
+        <li>Vertex: (0, 0)</li>
+        <li>Axis: x-axis</li>
+        <li>Focus: (a, 0)</li>
+        <li>Directrix: x + a = 0</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Parabola Opening Upward</h2>
+    <p><b>Equation:</b> x² = 4ay</p>
+    <ul>
+        <li>Vertex: (0, 0)</li>
+        <li>Axis: y-axis</li>
+        <li>Focus: (0, a)</li>
+        <li>Directrix: y + a = 0</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Parabola Opening to the Left</h2>
+    <p><b>Equation:</b> y² = −4ax</p>
+    <ul>
+        <li>Vertex: (0, 0)</li>
+        <li>Axis: x-axis</li>
+        <li>Focus: (−a, 0)</li>
+        <li>Directrix: x − a = 0</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Parabola Opening Downward</h2>
+    <p><b>Equation:</b> x² = −4ay</p>
+    <ul>
+        <li>Vertex: (0, 0)</li>
+        <li>Axis: y-axis</li>
+        <li>Focus: (0, −a)</li>
+        <li>Directrix: y − a = 0</li>
+    </ul>
+
+    <hr>
+
+    <p align="center">
+        <b>Note:</b> The direction of the parabola depends on the sign of <i>a</i>.
+    </p>
+
+</body>
+</html>
